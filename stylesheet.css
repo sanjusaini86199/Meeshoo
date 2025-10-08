@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 45px;
+    text-align: center;
+
+}
+.title{                                                                                             
+    display: flex;
+    gap: 35px;
+}
+.title2{
+    display: flex;
+    margin-left: 205px;
+    gap: 30px;
+}
+
+.navbaar li{
+    white-space: nowrap;
+    list-style-type: none;
+}
+.icon{
+    display: flex;
+    margin-left: 40px;
+    gap: 60px;
+    
+}
+.menubaar{
+    display: flex;
+    margin-top: 10px;
+    gap: 20px;
+    overflow: auto;
+    overflow-y: hidden;
+
+}
+
+.smart{
+margin-top: 70px;
+margin-left: 70%;
+
+}
+.btn1{
+    display: flex;
+    gap: 80px;
+    height: 50px;
+    width: 90%;
+    margin-left: 80px;
+    border-radius: 4px;
+    margin-top: 8px;
+    
+}
+.gallery{
+    display: flex;
+    gap: 40px;
+    text-align: center;
+    margin-top: 20px;
+    background-color: pink;
+    height: 200px;
+}
+.gold1{
+    display: flex;
+    margin-left: 65%;
+    gap: 70px;
+}
+.gold2{
+    display: flex;
+    margin-left: 65%;
+    gap: 70px;
+}
+.brands{
+    display: flex;
+    margin-left: 53px;
+    gap: 15px;
+    overflow: auto;
+    margin-top: 20px;
+    margin-right: 53px;
+}
+.slider{
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+
+}
+.trend{
+    margin-top: 50px;
+    gap: 50px;
+}
